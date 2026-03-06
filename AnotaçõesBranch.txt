@@ -1,0 +1,26 @@
+Criar nova branch: git branch <nome-da-branch>
+
+Criar e mudar para a nova branch: git checkout -b <nome-da-branch>
+
+Mudar para uma branch existente: git checkout <nome-da-branch>
+
+Mudar para a branch anterior: git checkout -
+
+Criar branch baseada em commit/tag: git branch <nome-da-branch> <hash-do-commit>
+
+Listar branches locais: git branch
+
+Listar branches remotas: git branch -r
+
+Listar todas as branches (locais e remotas): git branch -a
+
+Verificar o branch atual: git branch
+
+Renomear a branch atual: git branch -m <novo-nome>
+
+Excluir uma branch local (já mesclada): git branch -d <nome-da-branch>
+
+Forçar exclusão de uma branch (mesmo sem mesclar): git branch -D <nome-da-branch>
+
+Excluir uma branch remota: git push origin --delete <nome-da-branch>
+
